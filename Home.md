@@ -1,4 +1,4 @@
-# Simple Koa2 - React - Redux boilerplate
+# Angular Material Forms example
 
 ## Initial Checks
 - check npm setup for production only (this was an issue I faced during setup):
@@ -694,4 +694,3 @@ For the FormArray fields there is a slightly different logic - we do not user us
   ...
 </div>
 ```
-
